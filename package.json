@@ -836,10 +836,10 @@
     "@vscode/test-electron": "^2.4.1",
     "eslint": "^8.57.0",
     "glob": "^7.2.3",
-    "mocha": "^9.2.2",
+    "mocha": "^11.7.5",
     "ts-loader": "^9.5.1",
     "typescript": "^4.8.4",
-    "webpack": "^5.93.0",
+    "webpack": "^5.102.1",
     "webpack-cli": "^4.10.0"
   },
   "dependencies": {
